@@ -1,4 +1,4 @@
-SELECT nama_produk, harga 
+SELECT nama_produk, harga_rupiah 
 FROM produk 
 WHERE id_produk = (
     SELECT id_produk 
@@ -6,4 +6,5 @@ WHERE id_produk = (
     GROUP BY id_produk 
     ORDER BY COUNT(*) DESC 
     LIMIT 1
+
 );
